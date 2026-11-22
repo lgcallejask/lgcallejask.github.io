@@ -3,6 +3,7 @@ layout: post
 title: "Notes on Digital Minimalism and Markdown"
 date: 2026-07-20 14:30:00 -0300
 lang: en
+description: "Exploring why plain-text formats and Markdown outlast proprietary note-taking apps, and how Jekyll + GitHub Pages make publishing effortless."
 topics:
   - notes
   - workflow

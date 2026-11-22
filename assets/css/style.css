@@ -399,6 +399,23 @@ pre code {
   margin-bottom: 0.5rem;
 }
 
+/* Writing page card extras */
+.project-title .post-date {
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: var(--tx-2);
+  margin-left: 0.5rem;
+  width: auto;
+  white-space: nowrap;
+}
+
+.post-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
 /* Footer */
 footer {
   margin-top: 4rem;
@@ -521,8 +538,10 @@ footer {
 }
 
 /* Bilingual post filtering */
-html[data-lang="en"] .post-item[data-lang="es"] { display: none !important; }
-html[data-lang="es"] .post-item[data-lang="en"] { display: none !important; }
+html[data-lang="en"] .post-item[data-lang="es"],
+html[data-lang="en"] .post-card[data-lang="es"] { display: none !important; }
+html[data-lang="es"] .post-item[data-lang="en"],
+html[data-lang="es"] .post-card[data-lang="en"] { display: none !important; }
 
 /* Bilingual topic filtering */
 html[data-lang="en"] .topic-link[data-lang="es"]      { display: none; }

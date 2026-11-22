@@ -3,6 +3,7 @@ layout: post
 title: "Bienvenido a mi Sitio"
 date: 2026-07-22 10:00:00 -0300
 lang: es
+description: "Una introducción a este sitio Jekyll minimalista: su filosofía de diseño, paleta de colores Flexoki y enfoque de texto plano."
 topics:
   - meta
   - sitios-estaticos

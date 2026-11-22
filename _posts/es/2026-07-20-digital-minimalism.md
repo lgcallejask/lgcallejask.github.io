@@ -3,6 +3,7 @@ layout: post
 title: "Notas sobre Minimalismo Digital y Markdown"
 date: 2026-07-20 14:30:00 -0300
 lang: es
+description: "Por qué los formatos de texto plano y Markdown perduran más que las apps propietarias, y cómo Jekyll + GitHub Pages hacen la publicación sin esfuerzo."
 topics:
   - notas
   - flujo-de-trabajo

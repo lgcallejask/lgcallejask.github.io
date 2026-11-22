@@ -23,7 +23,7 @@ relative_links:
 # Navigation items
 navigation:
   - title: Writing
-    url: /
+    url: /writing/
   - title: Topics
     url: /topics/
   - title: Random
