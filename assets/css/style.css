@@ -382,25 +382,25 @@ pre code {
   border-radius: 0;
 }
 
-/* Projects grid / list */
-.project-card {
+/* Writing card list */
+.post-card {
   margin-bottom: 2rem;
   padding-bottom: 1.5rem;
   border-bottom: 1px solid var(--border);
 }
 
-.project-title {
+.post-card-title {
   font-size: 1.2rem;
   margin-bottom: 0.3rem;
 }
 
-.project-desc {
+.post-card-desc {
   color: var(--tx-2);
   margin-bottom: 0.5rem;
 }
 
 /* Writing page card extras */
-.project-title .post-date {
+.post-card-title .post-date {
   font-weight: 400;
   font-size: 0.85rem;
   color: var(--tx-2);

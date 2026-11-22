@@ -28,8 +28,6 @@ navigation:
     url: /topics/
   - title: Random
     url: "#"
-  - title: Projects
-    url: /projects/
 
 # Exclude from processing
 exclude:

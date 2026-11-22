@@ -3,7 +3,6 @@ en:
     writing: "Writing"
     topics: "Topics"
     random: "Random"
-    projects: "Projects"
   sections:
     topics: "Topics"
     writing: "Writing"
@@ -26,7 +25,6 @@ es:
     writing: "Escritos"
     topics: "Temas"
     random: "Aleatorio"
-    projects: "Proyectos"
   sections:
     topics: "Temas"
     writing: "Escritos"

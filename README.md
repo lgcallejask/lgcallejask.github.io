@@ -24,7 +24,7 @@ Designed after the aesthetic of **Steph Ango (stephango.com)**, using the **Flex
 ├── Gemfile              # Ruby dependencies & Jekyll plugins
 ├── index.md             # Homepage content
 ├── about.md             # About page
-├── projects.md          # Featured projects page
+├── writing.md           # Writing archive page
 ├── _posts/              # Markdown blog posts (YYYY-MM-DD-title.md)
 ├── _layouts/            # Master HTML templates (default, home, post, page)
 ├── _includes/           # Reusable components (head, header, footer)

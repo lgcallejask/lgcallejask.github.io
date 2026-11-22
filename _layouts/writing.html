@@ -8,12 +8,12 @@ layout: default
   <div class="page-content">
     {% assign sorted_posts = site.posts | sort: "date" | reverse %}
     {% for post in sorted_posts %}
-      <div class="project-card post-card" data-lang="{{ post.lang | default: 'en' }}">
-        <h3 class="project-title">
+      <div class="post-card" data-lang="{{ post.lang | default: 'en' }}">
+        <h3 class="post-card-title">
           <a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="post-date">{{ post.date | date: "%Y-%m-%d" }}</span>
         </h3>
         {% if post.description %}
-          <p class="project-desc">{{ post.description }}</p>
+          <p class="post-card-desc">{{ post.description }}</p>
         {% endif %}
         {% if post.topics and post.topics.size > 0 %}
           <div class="post-card-tags">
