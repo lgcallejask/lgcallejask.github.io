@@ -241,8 +241,13 @@ a:hover {
   color: var(--tx-2);
   margin-top: 0.5rem;
   display: flex;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.75rem;
   align-items: center;
+}
+
+.post-content {
+  overflow-wrap: break-word;
 }
 
 .tag-pill,
@@ -254,6 +259,8 @@ a:hover {
   font-size: 0.75rem;
   text-decoration: none;
   font-family: var(--font-mono);
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .topic-pill:hover {

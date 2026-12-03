@@ -30,7 +30,7 @@ layout: default
       <span>
         <span data-i18n="post.reading_time" data-i18n-param-minutes="{{ minutes }}">{% if page.lang == 'es' %}{{ minutes }} min de lectura{% else %}{{ minutes }} min read{% endif %}</span>
       </span>
-      {% if page.topics %}
+      {% if page.topics and page.topics.size > 0 %}
         <span>&middot;</span>
         {% for topic in page.topics %}
           <a href="{{ '/topics/' | append: topic | append: '/' | relative_url }}" class="topic-pill">{{ topic }}</a>
